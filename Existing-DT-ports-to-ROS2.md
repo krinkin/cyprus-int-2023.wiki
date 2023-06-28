@@ -15,3 +15,7 @@ Rewriting Components:
 In some cases, it might be necessary to rewrite certain components or packages from scratch to fully leverage the ROS 2 framework. This approach allows for designing and developing components tailored specifically for ROS 2, incorporating the latest features and best practices. While it may be time-consuming, it provides an opportunity to optimize performance, utilize ROS 2-specific capabilities, and ensure seamless integration with the ROS 2 ecosystem.
 
 Leveraging ROS 2 Bridges: ROS 2 provides built-in bridges that facilitate communication between ROS 1 and ROS 2 nodes. By utilizing these bridges, existing ROS 1 components in Duckietown can be connected to the ROS 2 middleware. This approach can be useful when migrating critical ROS 1 components proves challenging or requires more time. However, it is important to note that the bridges may introduce limitations and performance overhead compared to native ROS 2 integration.
+
+https://industrial-training-master.readthedocs.io/en/melodic/_source/session7/ROS1-to-ROS2-porting.html
+
+Link to basic ROS 1 to ROS 2 porting.
