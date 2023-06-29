@@ -17,5 +17,12 @@ In some cases, it might be necessary to rewrite certain components or packages f
 Leveraging ROS 2 Bridges: ROS 2 provides built-in bridges that facilitate communication between ROS 1 and ROS 2 nodes. By utilizing these bridges, existing ROS 1 components in Duckietown can be connected to the ROS 2 middleware. This approach can be useful when migrating critical ROS 1 components proves challenging or requires more time. However, it is important to note that the bridges may introduce limitations and performance overhead compared to native ROS 2 integration.
 
 https://industrial-training-master.readthedocs.io/en/melodic/_source/session7/ROS1-to-ROS2-porting.html
-
 Link to basic ROS 1 to ROS 2 porting.
+
+https://github.com/lgsvl/duckietown2
+Sample project with DT ported to ROS2. They wrote some custom packages to make it work. 
+
+https://industrial-training-master.readthedocs.io/en/melodic/_source/session7/ROS1-ROS2-bridge.html
+This is a tutorial for using the ROS bridge, which is the same for all apps.
+
+Overall, there aren't a lot of sample projects for DT porting to ROS2 easily available, but it is essentially the same for most apps, so we should be able to use similar techniques for our purposes.
