@@ -25,7 +25,15 @@ we need to make a list of essential of them. Please, make a wiki page
 [dt-drone-interface](https://github.com/duckietown/dt-drone-interface) - Docker image containing the ROS interface for a duckiedrone  
 [dt-rosbridge-websocket](https://github.com/duckietown/dt-rosbridge-websocket) - Dockerfile that deploys the WebSocket bridge from the RosBridge Suite (http://wiki.ros.org/rosbridge_suite)  
 [dt-autolab-device-interface](https://github.com/duckietown/dt-autolab-device-interface) - Autolab Interface module running on each Autolab device  
-[dt-machine-learning-base-environment]() -   
+[dt-machine-learning-base-environment](https://github.com/duckietown/dt-machine-learning-base-environment) - Docker image for a base image containing machine learning tools  
+[dt-autolab-commons](https://github.com/duckietown/dt-autolab-commons) - Base Docker image with common libraries and environment setup for Docker images running on DTA robots  
+[dt-autolab-localization](https://github.com/duckietown/dt-autolab-localization) - Autolab Localization module running on DTA robots  
+[dt-aido-autolab-evaluator](https://github.com/duckietown/dt-aido-autolab-evaluator) - Evaluator for AIDO challenges taking place on a Duckietown Autolab  
+[]() -   
+[]() -   
+[]() -   
+[]() -   
+[]() -   
 []() -   
 []() -   
 
