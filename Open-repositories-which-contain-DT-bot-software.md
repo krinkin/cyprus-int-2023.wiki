@@ -7,7 +7,7 @@ dt-ros-commons
 we need to make a list of essential of them. Please, make a wiki page
 
 
-[duckietown-shell-commands](github.com/duckietown/duckietown-shell-commands) - Commands for Duckietown shell ##
+[duckietown-shell-commands](github.com/duckietown/duckietown-shell-commands) - Commands for Duckietown shell  
 [duckietown-world](github.com/duckietown/duckietown-world) - This package provides functions to reason about the state of the world in Duckietown
 [dt-commons](github.com/duckietown/dt-commons) - Environment with common (non-ROS) libraries for Duckietown
 [dt-duckiebot-interface](github.com/duckietown/dt-duckiebot-interface) - The set of drivers that run on the robot
